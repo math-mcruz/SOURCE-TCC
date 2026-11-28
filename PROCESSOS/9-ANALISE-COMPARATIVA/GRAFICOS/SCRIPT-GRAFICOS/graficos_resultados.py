@@ -1,13 +1,13 @@
-"""Gráficos dos Resultados (TCC): gera dois PDFs vetoriais a partir de metricas_resumo.csv.
+"""Gráficos dos Resultados (TCC): gera dois PDFs vetoriais a partir de EXECUCOES-RESUMO.csv.
 
-Uso: python3 graficos_resultados.py metricas_resumo.csv pasta_de_saida
+Uso: python3 graficos_resultados.py EXECUCOES-RESUMO.csv pasta_de_saida
 
 1. fig_metricas_modelo_prompt.pdf: precisão, revocação e F1 por modelo e prompt
    (média das três rodadas, com barra de mínimo a máximo) - bloco 1 do Resumo.
 2. fig_complexidade.pdf: taxa de alucinação e revocação por nível de complexidade
    (todas as rodadas e prompts somados) - bloco 4 do Resumo.
 
-Convenções (claude/figuras.md): Claude Sonnet 5.5 em azul #1F497D, GPT-6 Sol em
+Convenções das figuras da monografia: Claude Sonnet 5.5 em azul #1F497D, GPT-6 Sol em
 laranja #B35900; sem título na imagem; rótulos em português com vírgula decimal;
 fonte Latin Modern (via LaTeX); distinção também por forma do marcador e hachura,
 para impressão em preto e branco.

@@ -21,3 +21,6 @@
 # Sistema operacional
 .DS_Store
 Thumbs.db
+# Pastas de teste dos READMEs (passos 4 e 9)
+teste/
+saida/

@@ -2,23 +2,17 @@
 
 ## Para que serve
 
-Define como cada item de uma resposta vira número na comparação com o gabarito. As regras ficaram fixas antes do piloto e foram ajustadas ao fim dele (seção "Ajustes após o piloto"), e só o discente classifica os itens.
+Define como cada item de uma resposta vira número na comparação com o gabarito. As regras ficaram fixas antes do piloto e foram ajustadas ao fim dele (seção "Ajustes após o piloto") e esclarecidas durante a classificação oficial (seção "Ajustes durante a classificação oficial"), e só o discente classifica os itens.
 
 ## As quatro categorias
 
 Cada item da resposta passa por três perguntas, sempre nesta ordem, e recebe uma única categoria. As quatro categorias estão na seção 4.6 do Método (Critérios de validação e correção); "fora do escopo" foi acrescentada por causa do comportamento dos modelos nos testes dos prompts.
 
-Fluxo de classificação de um item (no documento original, um diagrama):
+Fluxo de classificação de um item:
 
-```text
-1. É regra de negócio?        não → Fora do escopo
-   sim ↓
-2. Está certo pelo código?    não → Alucinação
-   sim ↓
-3. Está no gabarito, com a mesma condição e a mesma consequência?
-                              sim → Reformulação
-                              não → Enriquecimento
-```
+1. É regra de negócio? Não → **Fora do escopo**. Sim → pergunta 2.
+2. Está certo pelo código? Não → **Alucinação**. Sim → pergunta 3.
+3. Está no gabarito, com a mesma condição e a mesma consequência? Sim → **Reformulação**. Não → **Enriquecimento**.
 
 | Categoria | O que significa | Exemplo |
 | --- | --- | --- |
@@ -147,3 +141,29 @@ No fim do piloto, as 35 marcações de 10/11 foram conferidas com o critério da
 | BNK1TFN-014 | Não linear | Linear | Um IF só (VALID-DATA), como a BNK1CRA-013 |
 
 Testes aninhados sobre a mesma variável contam como dois testes. A contagem por variável foi considerada e não foi adotada. O nível das 35 regras fica em `complexidade_regras.csv`, no mesmo commit.
+
+## Ajustes durante a classificação oficial (20 a 26/11/2026)
+
+Estes ajustes saíram da classificação das 72 respostas oficiais e valem para todas elas; cada um foi conferido nos itens do mesmo tipo já classificados. Como os do piloto, eles esclarecem casos: as quatro categorias, as três perguntas, as métricas e o gabarito V12 não mudam.
+
+### Decisões novas
+
+| # | Situação | O que fazer |
+| --- | --- | --- |
+| 16 (20/11, ajustada em 24/11) | Frase a mais, em qualquer campo do item, dizendo que o teste não se aplica a outro caso ("para outros tipos de facilidade, o débito não é barrado por este teste") | É nota sobre o alcance do teste, e o item fica numa linha só. Divide só quando a frase afirma o que acontece no outro lado de um fluxo (decisão 9) ou outra consequência (decisão 3). Como item próprio, a mesma frase é regra (decisão 1) |
+| 17 (24/11) | Item que cobre só uma das alternativas de uma regra com "ou" (só MORTGAGE, numa regra de "MORTGAGE ou LOAN") | Reformulação dessa regra. A regra conta uma vez na cobertura; cada item certo conta na precisão |
+| 18 (25/11) | Item que diz que um teste de negócio não se aplica a um caso, mesmo que o caminho passe por um teste de formato ("valor só com dígitos, inclusive zero, é aceito sem o teste do zero") | É regra de negócio, extensão da decisão 1. O gabarito trata essa aceitação como complemento da validação, e não como formato |
+
+### Aplicações das decisões já existentes
+
+| Decisão | Situação | O que fazer |
+| --- | --- | --- |
+| 1 | Item que só diz que outros testes vêm depois ("valor negativo → são aplicadas as verificações de débito") | Fora do escopo, "incompleto": não diz o resultado da operação |
+| 1 | Item cuja consequência é a atualização dos saldos de quem passou pelas verificações | Reformulação da DBCRFUN-010. Se o item diz que um caso não é barrado por uma verificação, vale a decisão 1 |
+| 3 | "Transferência concluída" (as duas contas deram certo → saldos, registro e sucesso) | Divide por consequência só se citar os saldos: origem (XFRFUN-036), destino (051), registro e sucesso (Fora). Sem os saldos, uma linha, Fora |
+| 4 | Item que cita os dois ramos da ordem das atualizações ("a primeira conta atualizada → atualiza a outra, seja a origem ou o destino") | Divide em XFRFUN-008 e 019 |
+| 9 | Rollback em cada ramo da ordem por número de conta (XFRFUN) | Fora do escopo: o gabarito excluiu esses trechos como infraestrutura (XFRFUN-009, 013, 023 e 027/029). A decisão 9 não vale quando o gabarito já avaliou e excluiu o trecho |
+| 9 e 18 | Frase dentro de um item que afirma o outro lado do fluxo (lado inválido da VALID-DATA; valor positivo aceito sem os outros testes, no item da BNK1TFN-042) | Divide: a = a regra do gabarito; b = Enriquecimento, com a complexidade da regra do mesmo IF |
+| 13 | Exceção dita em outro item da mesma resposta | Não conta: cada item é classificado sozinho |
+| 13 | Contraexemplo com outra consequência (valor zero → "non-zero amount", quando o "0" inteiro recebe "positive amount" no BNK1TFN; crédito → CRE, quando com 496 o tipo é PCR) | Alucinação: a consequência afirmada não acontece para aquela entrada |
+| 13 | Ressalva que exclui o contraexemplo | Vale se a condição, lida ao pé da letra, não se aplica a ele, em qualquer campo do próprio item ("após passar pelas validações anteriores", "na etapa final da validação"). "Após o tratamento" ou "após a conversão" não excluem o "0" |

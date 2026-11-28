@@ -7,8 +7,8 @@ Etapa de análise comparativa do experimento, feita em 27 e 28/11/2026 sobre a c
 | Arquivo | Conteúdo | Conferência |
 | --- | --- | --- |
 | `EXECUCOES-CLASSIFICADAS.xlsx`, versão final de 27/11/2026 (SHA-256 `5aee12c1…`) | 72 respostas oficiais, 779 itens (abas Itens, Regras e Execuções) | Conferência completa da aba Itens: todas as linhas com categoria válida, regra do mesmo programa, complexidade, linhas divididas com observação e numeração sem buracos |
-| `metricas_resumo.csv` (SHA-256 `d4f897dd…`) | Aba Resumo exportada (blocos 1 a 4) | Os itens da planilha reproduzem exatamente os blocos 2 e 4, e o bloco 1 bate com o bloco 2 |
-| `extracao_metricas.md` | Tabelas geradas do CSV | Tabelas geradas diretamente do CSV |
+| `EXECUCOES-RESUMO.csv` (SHA-256 `5859ee4b…`) | Aba Resumo exportada (blocos 1 a 4) | Os itens da planilha reproduzem exatamente os blocos 2 e 4, e o bloco 1 bate com o bloco 2 |
+| `EXTRACAO-METRICAS.md` | Tabelas geradas do CSV | Tabelas geradas diretamente do CSV |
 | GABARITO.xlsx V12 | 35 regras de 27 pares (13 lineares e 22 não lineares) | Usado só para a qualidade do comentário de cada par (o nível de complexidade vem da aba Regras da planilha) |
 
 Critério de diferença relevante (Seção 4.6, aplicado aos modelos e aos prompts): as faixas de mínimo a máximo das três rodadas não se sobrepõem. A comparação usa os valores exatos (frações); as tabelas mostram percentuais com uma casa e F1 com duas. A taxa de alucinação é 1 − precisão, então segue sempre o resultado da precisão.
@@ -286,7 +286,7 @@ As limitações que não vêm dos dados (avaliador único que sabia qual modelo 
 
 ## 7. Gráficos
 
-Gerados por `graficos_resultados.py` a partir do `metricas_resumo.csv` (blocos 1 e 4), em PDF vetorial, com as convenções de figuras da monografia (Claude Sonnet 5.5 em azul #1F497D com círculo e coluna cheia; GPT-6 Sol em laranja #B35900 com quadrado e coluna hachurada; sem título na imagem; vírgula decimal; Latin Modern; 16 cm de largura). O script precisa de LaTeX com `lmodern` e `cm-super`.
+Gerados por `graficos_resultados.py` a partir do `EXECUCOES-RESUMO.csv` (blocos 1 e 4), em PDF vetorial, com as convenções de figuras da monografia (Claude Sonnet 5.5 em azul #1F497D com círculo e coluna cheia; GPT-6 Sol em laranja #B35900 com quadrado e coluna hachurada; sem título na imagem; vírgula decimal; Latin Modern; 16 cm de largura). O script precisa de LaTeX com `lmodern` e `cm-super`.
 
 | Arquivo | O que mostra | Como ler |
 | --- | --- | --- |

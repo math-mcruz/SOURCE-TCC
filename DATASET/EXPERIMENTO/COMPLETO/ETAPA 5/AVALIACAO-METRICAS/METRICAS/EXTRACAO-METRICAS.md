@@ -9,7 +9,7 @@ Arquivos desta etapa:
 
 ## Como as métricas são calculadas
 
-Cada item de uma resposta recebe uma categoria, pelas regras de contagem (`regras_de_contagem.md`): Reformulação (R), Enriquecimento (E), Alucinação (A) ou Fora do escopo (F). Os itens Fora do escopo não entram em nenhuma conta.
+Cada item de uma resposta recebe uma categoria, pelas regras de contagem (`CONTAGEM-REGRAS.md`): Reformulação (R), Enriquecimento (E), Alucinação (A) ou Fora do escopo (F). Os itens Fora do escopo não entram em nenhuma conta.
 
 | Métrica | Fórmula |
 | --- | --- |

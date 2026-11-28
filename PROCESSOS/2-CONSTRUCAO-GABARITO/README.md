@@ -24,7 +24,23 @@ grava uma planilha nova.
 | Pasta | Conteúdo |
 |---|---|
 | `V1/`, `V2/` | Planilhas de revisão intermediárias |
-| `V3/` | Gabarito usado no piloto (versão V11, 37 regras) |
+| `V3 (FINAL)/` | Gabarito usado no piloto (versão V11, 37 regras) |
 
 A versão final do gabarito (V12, 35 regras), revisada depois do piloto, está em
-`7-AVALIACAO-SEMANTICA/PLANILHAS/GABARITO.xlsx`.
+[7-AVALIACAO-SEMANTICA/PLANILHAS/GABARITO.xlsx](../7-AVALIACAO-SEMANTICA/PLANILHAS/GABARITO.xlsx).
+
+## Execução
+
+A partir da raiz do repositório, o comando abaixo gera uma nova planilha de candidatos:
+
+```bash
+python "PROCESSOS/2-CONSTRUCAO-GABARITO/SCRIPTS/FASE 1/V2/monta_planilha.py" --origem "DATASET/ORIGINAL/cobol_src" --saida candidatos.xlsx
+```
+
+Após revisar e preencher os candidatos na planilha, a aba Gabarito pode ser gerada com:
+
+```bash
+python "PROCESSOS/2-CONSTRUCAO-GABARITO/SCRIPTS/FASE 2/gera_gabarito.py" --entrada candidatos.xlsx --saida gabarito_revisado.xlsx
+```
+
+A revisão manual é indispensável. Os comandos não reproduzem, por si só, as decisões do gabarito final V12.

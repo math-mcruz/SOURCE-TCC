@@ -6,9 +6,9 @@ estão em `DATASET/EXPERIMENTO/COMPLETO/EVIDENCIAS EXECUCAO`.
 
 | Pasta | Conteúdo |
 |---|---|
-| `ETAPA 1/` | Entradas enviadas aos modelos e planilha de registro |
-| `ETAPA 2/` | Código limpo, regras de contagem e respostas dos modelos (`RESPOSTAS-LLMS/<RODADA>/<MODELO>/<PROGRAMA>`) |
-| `ETAPA 3/` | Planilha de execuções e regras de contagem ao fim da execução |
+| `ETAPA 1/` | Entradas enviadas aos modelos e planilha de registro (a do piloto, já com o gabarito V12, com as linhas das 72 execuções em branco) |
+| `ETAPA 2/` | Código limpo e respostas dos modelos (`RESPOSTAS-LLMS/<RODADA>/<MODELO>/<PROGRAMA>`) |
+| `ETAPA 3/` | Planilha com as 72 execuções registradas (data e hora, modelo exibido, SHA-256 da entrada) e regras de contagem em vigor ao fim da execução, antes da classificação |
 
 ## Nome dos arquivos de resposta
 
