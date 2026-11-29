@@ -38,6 +38,7 @@ A análise por estratégia e por complexidade está no [Capítulo 5 da monografi
 | [`DATASET/EXPERIMENTO`](DATASET/EXPERIMENTO/) | Arquivos de trabalho: teste dos prompts, piloto e experimento completo, com os prints das conversas |
 | [`PROCESSOS`](PROCESSOS/) | Artefatos de cada passo do método, um passo por pasta (1 a 9) |
 | [`MONOGRAFIA`](MONOGRAFIA/) | PDF do trabalho |
+| [`CRONOLOGIA.md`](CRONOLOGIA.md) | Datas de cada etapa e das decisões (citado na Seção 4.6) |
 
 ## Origem do código
 
