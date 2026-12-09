@@ -2,7 +2,7 @@
 
 O gabarito é a lista de regras de negócio usada como referência para avaliar as
 respostas dos modelos. Foi montado a partir dos pares comentário-código dos quatro
-programas, com revisão manual validada com o orientador (Seção 4.3 da monografia).
+programas, com revisão manual validada com o orientador (Seção 3.3 da monografia).
 
 ## Scripts (`SCRIPTS/`)
 

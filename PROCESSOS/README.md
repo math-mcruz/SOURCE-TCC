@@ -1,7 +1,7 @@
 # PROCESSOS
 
 Artefatos de cada passo do método, na ordem em que foram executados. O método
-está descrito no Capítulo 4 da monografia.
+está descrito no Capítulo 3 da monografia.
 
 | Pasta | Passo |
 |---|---|

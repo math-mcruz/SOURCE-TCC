@@ -25,10 +25,10 @@ As médias gerais por modelo, considerando os três prompts e as três rodadas, 
 
 Os modelos apresentaram alta precisão, mas omitiram parte das regras do gabarito.
 Nessas médias gerais, as faixas de mínimo a máximo dos dois modelos se sobrepõem.
-Pelo critério da Seção 4.6, a única diferença relevante entre os modelos ocorreu
+Pelo critério da Seção 3.6, a única diferença relevante entre os modelos ocorreu
 no prompt C (chain-of-thought): revocação de 86,7% do GPT-6 Sol contra 82,9% do
 Claude Sonnet 5.5, e F1 de 0,92 contra 0,90.
-A análise por estratégia e por complexidade está no [Capítulo 5 da monografia](MONOGRAFIA/TCC.pdf).
+A análise por estratégia e por complexidade está no [Capítulo 4 da monografia](MONOGRAFIA/TCC.pdf).
 
 ## Estrutura
 
@@ -38,7 +38,11 @@ A análise por estratégia e por complexidade está no [Capítulo 5 da monografi
 | [`DATASET/EXPERIMENTO`](DATASET/EXPERIMENTO/) | Arquivos de trabalho: teste dos prompts, piloto e experimento completo, com os prints das conversas |
 | [`PROCESSOS`](PROCESSOS/) | Artefatos de cada passo do método, um passo por pasta (1 a 9) |
 | [`MONOGRAFIA`](MONOGRAFIA/) | PDF do trabalho |
-| [`CRONOLOGIA.md`](CRONOLOGIA.md) | Datas de cada etapa e das decisões (citado na Seção 4.6) |
+| [`CRONOLOGIA.md`](CRONOLOGIA.md) | Datas de cada etapa e das decisões (citado na Seção 3.6) |
+
+Os documentos datados até 30/11/2026, como as regras de contagem e a análise
+comparativa, citam a numeração anterior da monografia, em que o Método era o
+Capítulo 4 e os Resultados, o Capítulo 5 (ver [`CRONOLOGIA.md`](CRONOLOGIA.md), 08/12/2026).
 
 ## Origem do código
 

@@ -1,16 +1,17 @@
 # 9. Análise comparativa
 
 Comparação dos resultados entre modelos e prompts, com o critério definido na
-Seção 4.6 (a diferença é relevante quando as faixas de mínimo a máximo das três
-rodadas não se sobrepõem), e com os trabalhos relacionados. A discussão completa
-está no Capítulo 5 da monografia.
+Seção 3.6 (a diferença é relevante quando as faixas de mínimo a máximo das três
+rodadas não se sobrepõem), e com os trabalhos relacionados. A discussão está no
+Capítulo 4 da monografia, e a comparação com os trabalhos relacionados, na
+Seção 5.3.
 
 | Arquivo | Conteúdo |
 |---|---|
 | `ANALISE/ANALISE-COMPARATIVA.md` | Tabelas, aplicação do critério e decisões da análise |
 | `GRAFICOS/fig_metricas_modelo_prompt.pdf` | Precisão, revocação e F1 por modelo e prompt (média e faixa das três rodadas) |
 | `GRAFICOS/fig_complexidade.pdf` | Taxa de alucinação e revocação por complexidade da regra |
-| `GRAFICOS/SCRIPT-GRAFICOS/graficos_resultados.py` | Gera as figuras do Capítulo 5 |
+| `GRAFICOS/SCRIPT-GRAFICOS/graficos_resultados.py` | Gera as figuras do Capítulo 4 |
 | `GRAFICOS/SCRIPT-GRAFICOS/EXECUCOES-RESUMO.csv` | Cópia do CSV do passo 8, entrada do script |
 
 ## Geração dos gráficos

@@ -1,6 +1,6 @@
 # 3. Prompts
 
-Os três prompts do experimento (Seção 4.4 da monografia). O marcador
+Os três prompts do experimento (Seção 3.4 da monografia). O marcador
 `{{CODIGO_COBOL}}` é substituído pelo código sem comentários no passo 4.
 
 | Arquivo | Estratégia |

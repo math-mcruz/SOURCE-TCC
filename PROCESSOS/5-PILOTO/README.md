@@ -11,4 +11,4 @@ do piloto não entram nos resultados.
 | `ETAPA 3/` | Planilha do piloto com as respostas classificadas |
 
 Depois do piloto, o gabarito passou para a versão V12, com 35 regras
-(Seção 4.3 da monografia).
+(Seção 3.3 da monografia).

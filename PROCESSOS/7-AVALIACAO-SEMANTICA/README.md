@@ -1,7 +1,7 @@
 # 7. Avaliação semântica
 
 Classificação manual de cada item das respostas em relação ao gabarito final
-(V12, 35 regras), segundo os critérios da Seção 4.6 da monografia. Foram 779
+(V12, 35 regras), segundo os critérios da Seção 3.6 da monografia. Foram 779
 itens nas 72 respostas oficiais.
 
 | Arquivo | Conteúdo |
