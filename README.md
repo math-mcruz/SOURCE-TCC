@@ -43,6 +43,7 @@ A análise por estratégia e por complexidade está no [Capítulo 4 da monografi
 Os documentos datados até 30/11/2026, como as regras de contagem e a análise
 comparativa, citam a numeração anterior da monografia, em que o Método era o
 Capítulo 4 e os Resultados, o Capítulo 5 (ver [`CRONOLOGIA.md`](CRONOLOGIA.md), 08/12/2026).
+Esses documentos também tratam a hipótese na forma anterior à defesa, com uma única hipótese, que reunia a precisão próxima de 91% e a concordância próxima de 93% com especialistas, e uma premissa sobre a lógica não linear. Na versão final, elas passaram a ser a H1 e a H2, e a concordância com especialistas saiu da hipótese (ver [`CRONOLOGIA.md`](CRONOLOGIA.md), 17/12/2026).
 
 ## Origem do código
 
